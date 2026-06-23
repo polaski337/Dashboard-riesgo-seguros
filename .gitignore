@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+insurance_risk_env/
+.venv/
+venv/
+env/
+
+# Streamlit and local files
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local or unrelated generated outputs
+repo_store/
+outputs/
+qa_docx_informe/
+proyecto_ice_videojuegos.ipynb
